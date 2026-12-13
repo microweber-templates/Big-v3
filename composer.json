@@ -8,13 +8,6 @@
             "email": "info@microweber.com"
         }
     ],
-    "autoload": {
-        "psr-4": {
-            "Templates\\Big\\": "",
-            "Templates\\Big\\Database\\Factories\\": "database/factories/",
-            "Templates\\Big\\Database\\Seeders\\": "database/seeders/"
-        }
-    },
     "autoload-dev": {
         "psr-4": {
             "Templates\\Big\\Tests\\": "Tests/"
