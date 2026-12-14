@@ -14,7 +14,8 @@
         }
     },
     "extra": {
-        "preview_url": "https://templates.microweber.com/big/public"
+        "preview_url": "https://templates.microweber.com/big/public",
+        "target-dir": "Big"
     },
-    "target-dir": "Big"
+    "license": "MIT"
 }
